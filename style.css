@@ -1,0 +1,742 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter",sans-serif;
+}
+
+
+body{
+
+    background:#F8F6F2;
+    color:#111111;
+    min-height:100vh;
+
+}
+
+
+/* NAVBAR */
+
+
+.navbar{
+
+    width:90%;
+    max-width:1400px;
+    height:85px;
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+}
+
+
+.logo{
+
+    font-size:28px;
+    font-weight:800;
+    letter-spacing:-1px;
+
+}
+
+
+.nav-links{
+
+    display:flex;
+    gap:38px;
+
+}
+
+
+.nav-links a{
+
+    text-decoration:none;
+    color:#66615B;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+
+.nav-links a:hover{
+
+    color:#8B7CF6;
+
+}
+
+
+.signin{
+
+    border:1px solid #EAE7E2;
+    background:white;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+
+/* HERO */
+
+
+.hero{
+
+    width:90%;
+    max-width:1400px;
+
+    margin:80px auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+
+
+.badge{
+
+    display:inline-block;
+
+    padding:10px 20px;
+
+    border-radius:50px;
+
+    background:#E9E3FF;
+
+    color:#6D5DFB;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:68px;
+
+    line-height:1.05;
+
+    letter-spacing:-3px;
+
+    font-weight:800;
+
+}
+
+
+
+.hero p{
+
+    margin-top:25px;
+
+    font-size:19px;
+
+    line-height:32px;
+
+    color:#6B665F;
+
+    max-width:500px;
+
+}
+
+
+
+.hero-btn{
+
+    margin-top:35px;
+
+    padding:16px 32px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#111111;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+
+/* HERO PREVIEW */
+
+
+.hero-preview{
+
+    height:480px;
+
+    background:white;
+
+    border-radius:35px;
+
+    border:1px solid #EAE7E2;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:
+    0 30px 70px rgba(0,0,0,.08);
+
+}
+
+
+
+
+.flow-box{
+
+    background:#F8F6F2;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    font-weight:600;
+
+}
+
+
+
+.flow-box div{
+
+    background:white;
+
+    padding:18px 45px;
+
+    border-radius:18px;
+
+    border:1px solid #EAE7E2;
+
+}
+
+
+
+.flow-box span{
+
+    display:block;
+
+    margin:15px;
+
+    color:#8B7CF6;
+
+    font-size:25px;
+
+}
+
+
+
+
+
+.floating-card{
+
+    position:absolute;
+
+    background:white;
+
+    padding:18px 25px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.08);
+
+    font-weight:600;
+
+}
+
+
+
+.card-one{
+
+    top:60px;
+    left:40px;
+
+    animation:float 4s infinite;
+
+}
+
+
+
+.card-two{
+
+    bottom:60px;
+    right:40px;
+
+    animation:float 5s infinite;
+
+}
+
+
+
+
+
+
+/* COMMAND CENTER */
+
+
+.command-section{
+
+    width:90%;
+    max-width:1000px;
+
+    margin:80px auto;
+
+}
+
+
+
+.command-card{
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:35px;
+
+    border:1px solid #EAE7E2;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.06);
+
+}
+
+
+
+.command-card label{
+
+    font-size:18px;
+
+    font-weight:700;
+
+}
+
+
+
+.command-card textarea{
+
+    width:100%;
+
+    height:150px;
+
+    margin-top:20px;
+
+    border:none;
+
+    outline:none;
+
+    resize:none;
+
+    background:#F8F6F2;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    font-size:16px;
+
+}
+
+
+
+.command-card button{
+
+    margin-top:20px;
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:20px;
+
+    background:#8B7CF6;
+
+    color:white;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+
+
+
+/* WORKSPACE */
+
+
+.workspace,
+.document-section,
+.templates{
+
+    width:90%;
+
+    max-width:1400px;
+
+    margin:100px auto;
+
+}
+
+
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+
+
+.section-title h2{
+
+    font-size:42px;
+
+    letter-spacing:-1px;
+
+}
+
+
+
+.section-title p{
+
+    margin-top:10px;
+
+    color:#6B665F;
+
+}
+
+
+
+
+
+.workspace-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:30px;
+
+}
+
+
+
+
+
+.workspace-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:30px;
+
+    border:1px solid #EAE7E2;
+
+    min-height:450px;
+
+}
+
+
+
+.workspace-card h3{
+
+    margin-bottom:25px;
+
+    font-size:22px;
+
+}
+
+
+
+
+
+
+
+/* WORKFLOW */
+
+
+.workflow-step{
+
+    background:#F8F6F2;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    margin-bottom:15px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    animation:slide .4s;
+
+}
+
+
+
+.step-number{
+
+    width:40px;
+
+    height:40px;
+
+    background:#8B7CF6;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+
+
+.workflow-arrow{
+
+    text-align:center;
+
+    font-size:25px;
+
+    color:#8B7CF6;
+
+}
+
+
+
+
+
+
+/* DOCUMENT */
+
+
+.document-card{
+
+    background:white;
+
+    padding:50px;
+
+    text-align:center;
+
+    border-radius:30px;
+
+    border:1px solid #EAE7E2;
+
+}
+
+
+
+.upload-icon{
+
+    font-size:45px;
+
+}
+
+
+
+.document-card button{
+
+    margin-top:25px;
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#111;
+
+    color:white;
+
+}
+
+
+
+
+
+
+
+/* TEMPLATES */
+
+
+.template-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.template-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    border:1px solid #EAE7E2;
+
+    transition:.3s;
+
+}
+
+
+
+.template-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+
+
+
+footer{
+
+    text-align:center;
+
+    padding:50px;
+
+    color:#66615B;
+
+}
+
+
+
+
+
+
+
+@keyframes float{
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+
+
+@keyframes slide{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+
+@media(max-width:900px){
+
+
+.hero{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.hero h1{
+
+    font-size:45px;
+
+}
+
+
+.workspace-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.template-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.nav-links{
+
+    display:none;
+
+}
+
+
+}

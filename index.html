@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FlowMind AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+
+    <div class="logo">
+
+        FlowMind AI
+
+    </div>
+
+
+
+    <div class="nav-links">
+
+        <a href="#">Features</a>
+
+        <a href="#">Templates</a>
+
+        <a href="#">Documents</a>
+
+        <a href="#">Docs</a>
+
+    </div>
+
+
+
+    <button class="signin">
+
+        Sign In
+
+    </button>
+
+
+</nav>
+
+
+
+
+
+
+
+
+
+<!-- HERO SECTION -->
+
+
+<section class="hero">
+
+
+<div class="hero-content">
+
+
+<span class="badge">
+
+    ✦ AI WORKFLOW ASSISTANT
+
+</span>
+
+
+
+
+<h1>
+
+Automate, Simplify &
+<br>
+Accelerate Your Workflow
+
+</h1>
+
+
+
+
+<p>
+
+FlowMind AI transforms your ideas into
+intelligent workflows and understands
+documents automatically.
+
+</p>
+
+
+
+
+<button class="hero-btn">
+
+Get Started →
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- HERO WORKFLOW PREVIEW -->
+
+
+<div class="hero-preview">
+
+
+<div class="floating-card card-one">
+
+Email Trigger
+
+</div>
+
+
+
+
+<div class="flow-box">
+
+
+<div>
+
+Trigger
+
+</div>
+
+
+<span>
+
+↓
+
+</span>
+
+
+
+<div>
+
+AI Agent
+
+</div>
+
+
+<span>
+
+↓
+
+</span>
+
+
+
+<div>
+
+Report
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<div class="floating-card card-two">
+
+PDF Analysis
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- AI COMMAND CENTER -->
+
+
+<section class="command-section">
+
+
+<div class="command-card">
+
+
+
+<label>
+
+What do you want to automate?
+
+</label>
+
+
+
+
+<textarea
+
+id="prompt"
+
+placeholder="Example: Create an automation workflow for analyzing customer feedback..."
+
+></textarea>
+
+
+
+
+
+<button id="generateBtn">
+
+Generate Workflow ✨
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- AI WORKSPACE -->
+
+
+<section class="workspace">
+
+
+
+<div class="section-title">
+
+
+<h2>
+
+AI Workspace
+
+</h2>
+
+
+<p>
+
+Build intelligent workflows with AI assistance.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="workspace-grid">
+
+
+
+<div class="workspace-card">
+
+
+<h3>
+
+Workflow Builder
+
+</h3>
+
+
+
+<div id="workflowCanvas">
+
+
+<div class="empty-state">
+
+Your AI workflow will appear here.
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="workspace-card">
+
+
+<h3>
+
+AI Insights
+
+</h3>
+
+
+
+
+<div id="result">
+
+Waiting for AI...
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- DOCUMENT INTELLIGENCE -->
+
+
+<section class="document-section">
+
+
+<div class="section-title">
+
+
+<h2>
+
+Document Intelligence
+
+</h2>
+
+
+<p>
+
+Upload documents and let AI extract insights automatically.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="document-card">
+
+
+
+<div class="upload-icon">
+
+📄
+
+</div>
+
+
+
+
+
+<h3>
+
+Upload PDF
+
+</h3>
+
+
+
+
+
+<p>
+
+Analyze documents, summarize content,
+extract key points and generate workflows.
+
+</p>
+
+
+
+
+
+<input
+
+type="file"
+
+id="documentInput"
+
+accept=".pdf"
+
+hidden
+
+>
+
+
+
+
+
+<button id="uploadBtn">
+
+Upload Document ✨
+
+</button>
+
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- TEMPLATE SECTION -->
+
+
+<section class="templates">
+
+
+
+<div class="section-title">
+
+
+<h2>
+
+Popular AI Automations
+
+</h2>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="template-grid">
+
+
+
+
+
+<div class="template-card">
+
+
+<h3>
+
+Resume AI
+
+</h3>
+
+
+<p>
+
+Analyze resumes and extract skills.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="template-card">
+
+
+<h3>
+
+Invoice AI
+
+</h3>
+
+
+<p>
+
+Extract data from invoices automatically.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="template-card">
+
+
+<h3>
+
+Email AI
+
+</h3>
+
+
+<p>
+
+Create smart email workflows.
+
+</p>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer>
+
+
+<h3>
+
+FlowMind AI
+
+</h3>
+
+
+
+<p>
+
+Build intelligent workflows powered by AI.
+
+</p>
+
+
+
+</footer>
+
+
+
+
+
+
+
+
+
+<!-- SCRIPTS -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+
+<script src="workflow.js"></script>
+
+<script src="api.js"></script>
+
+<script src="script.js"></script>
+
+<script src="document.js"></script>
+
+
+
+</body>
+
+
+</html>
